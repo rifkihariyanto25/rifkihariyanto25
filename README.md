@@ -12,7 +12,7 @@ Informatics Engineering undergraduate student at Telkom University Purwokerto. I
 
 # 💫 About Me:
 <p>
-    - :speech_balloon: Open to discussions about backend technologies and data systems. </br>
+    - :speech_balloon: Open to discussions about backend technologies. </br>
     - :mailbox: How to reach me: <a href="mailto:hariyantorifki25@gmail.com">Email me!</a> </br>
     - :cloud: Pronouns: He/Him. </br>
     - :game_die: I enjoy exploring cities, discovering hidden gems, and playing games during my free time. </br>
