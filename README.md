@@ -1,47 +1,85 @@
-## Hi there, I'm Rifki Aditya Hariyanto
-
-Bachelor of Informatics (GPA 3.77/4.00) from Telkom University Purwokerto. I work as an Application & Web Developer, with experience in internships and freelance projects covering database design, RESTful APIs, and payment gateway integration. I currently intern as an Application Developer at Polytron Indonesia.
-
-I like solving problems analytically, working in teams, and keeping project documents organized.
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rifkihariyanto25&label=Profile%20views&color=1d4ed8&style=flat" alt="Profile views" />
+<!-- Header: warna polos biru situs, tanpa gradien -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1d4ed8&height=120&section=header&text=Rifki%20Aditya%20Hariyanto&fontSize=38&fontColor=ffffff&fontAlignY=50" alt="Rifki Aditya Hariyanto" />
 </p>
+
+<p align="center">
+  <a href="https://rifkihariyanto.my.id/">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=1D4ED8&center=true&vCenter=true&width=520&height=40&lines=Application+Developer;Web+Developer;Backend+with+Laravel+and+MySQL;Open+to+internships%2C+jobs%2C+and+freelance" alt="Application Developer, Web Developer, Backend with Laravel and MySQL" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://rifkihariyanto.my.id/"><img src="https://img.shields.io/badge/Portfolio-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rifkiadityahariyanto"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:hariyantorifki25@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=rifkihariyanto25&label=Profile%20views&color=1d4ed8&style=for-the-badge" alt="Profile views" />
+</p>
+
+---
+
+## About
+
+Bachelor of Informatics (GPA 3.77/4.00) from **Telkom University Purwokerto**. I build web applications and internal company applications, with hands-on experience in database design, RESTful APIs, and payment gateway integration. Right now I am an Application Developer intern at **Polytron Indonesia**.
+
+I enjoy analytical problem solving, working in small teams, and keeping project documents tidy.
+
+## What I Work With
+
+| | |
+|---|---|
+| **Web and backend** | Laravel, PHP, MySQL, RESTful APIs, database design |
+| **Application development** | Building and maintaining internal company applications |
+| **Project coordination** | Leading small teams on internship and campus projects |
+| **Documentation and testing** | Technical documents, manual books, test cases, manual testing |
 
 ## Tech Stack
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-121011?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Trello-026AA7?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
+</p>
 
-## What I Do
+## Featured Project
 
-- **Web and backend development:** Laravel, PHP, MySQL, RESTful APIs, database design.
-- **Application development:** building and maintaining internal company applications (current internship at Polytron Indonesia).
-- **Project coordination:** I have led small teams on internship and campus projects, from planning to delivery.
-- **Documentation and testing:** technical documents, manual books, test cases, and manual testing.
+<a href="https://github.com/rifkihariyanto25/Digital-Product-Ecommerce">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rifkihariyanto25&repo=Digital-Product-Ecommerce&title_color=1d4ed8&text_color=334155&icon_color=1d4ed8&bg_color=ffffff&border_color=e2e8f0" alt="Digital-Product-Ecommerce" />
+</a>
+
+E-commerce website for a client, migrated from static HTML/CSS/JS to a dynamic Laravel system with a Filament admin panel and Midtrans payments. More projects are on my [portfolio](https://rifkihariyanto.my.id/projects.html).
+
+<!-- Tambahkan kartu repo lain dengan format yang sama; ganti nilai repo=NAMA-REPO [data needed] -->
 
 ## GitHub Stats
 
-![GitHub streak](https://streak-stats.demolab.com/?user=rifkihariyanto25&theme=default&hide_border=false)
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rifkihariyanto25&show_icons=true&hide_border=false&title_color=1d4ed8&text_color=334155&icon_color=1d4ed8&bg_color=ffffff&border_color=e2e8f0" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifkihariyanto25&layout=compact&title_color=1d4ed8&text_color=334155&bg_color=ffffff&border_color=e2e8f0" alt="Top languages" />
+</p>
 
-## Let's Connect
+<p>
+  <img src="https://streak-stats.demolab.com/?user=rifkihariyanto25&theme=default&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8&hide_border=false&border=e2e8f0" alt="GitHub streak" />
+</p>
 
-I am open to internships, jobs, and freelance work, and happy to talk about backend technologies.
+## Let's Talk
 
-[![Website](https://img.shields.io/badge/Website-1d4ed8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rifkihariyanto.my.id/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rifkiadityahariyanto)
-[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hariyantorifki25@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-495f7e?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rifkihariyanto25/)
-[![Blog](https://img.shields.io/badge/Blog-495f7e?style=for-the-badge&logo=blogger&logoColor=white)](https://rifkihariyanto25.blogspot.com/)
-[![YouTube](https://img.shields.io/badge/YouTube-495f7e?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC5MtHTAOmM9jmic4iHP4E8w)
+I am open to internships, jobs, and freelance work, and glad to talk about backend technologies. Outside of code, I like exploring cities, finding hidden spots, and playing games. Pronouns: he/him.
 
-Pronouns: he/him. Outside of code, I enjoy exploring cities, finding hidden spots, and playing games.
+<p>
+  <a href="https://www.instagram.com/rifkihariyanto25/"><img src="https://img.shields.io/badge/Instagram-495f7e?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://rifkihariyanto25.blogspot.com/"><img src="https://img.shields.io/badge/Blog-495f7e?style=flat-square&logo=blogger&logoColor=white" alt="Blog" /></a>
+  <a href="https://www.youtube.com/channel/UC5MtHTAOmM9jmic4iHP4E8w"><img src="https://img.shields.io/badge/YouTube-495f7e?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=1d4ed8&height=40&section=footer" alt="" />
+</p>
