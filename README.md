@@ -51,8 +51,8 @@ I enjoy analytical problem solving, working in small teams, and keeping project 
 
 ## Featured Project
 
-<a href="https://github.com/rifkihariyanto25/Digital-Product-Ecommerce">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rifkihariyanto25&repo=Digital-Product-Ecommerce&title_color=1d4ed8&text_color=334155&icon_color=1d4ed8&bg_color=ffffff&border_color=e2e8f0" alt="Digital-Product-Ecommerce" />
+<a href="https://github.com/rifkihariyanto25/digital-product-ecommerce">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rifkihariyanto25&repo=digital-product-ecommerce&title_color=1d4ed8&text_color=334155&icon_color=1d4ed8&bg_color=ffffff&border_color=e2e8f0" alt="Digital-Product-Ecommerce" />
 </a>
 
 E-commerce website for a client, migrated from static HTML/CSS/JS to a dynamic Laravel system with a Filament admin panel and Midtrans payments. More projects are on my [portfolio](https://rifkihariyanto.my.id/projects.html).
