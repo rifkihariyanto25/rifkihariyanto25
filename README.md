@@ -57,7 +57,21 @@ I enjoy analytical problem solving, working in small teams, and keeping project 
 
 E-commerce website for a client, migrated from static HTML/CSS/JS to a dynamic Laravel system with a Filament admin panel and Midtrans payments. More projects are on my [portfolio](https://rifkihariyanto.my.id/projects.html).
 
-<!-- Tambahkan kartu repo lain dengan format yang sama; ganti nilai repo=NAMA-REPO [data needed] -->
+## More Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [rs-bunda-landing-page](https://github.com/rifkihariyanto25/rs-bunda-landing-page) | Hospital app: online registration, queues, examinations, inpatient care, cashier, and pharmacy (team project, I wrote the backend) | PHP, MySQL, JavaScript |
+| [php-student-admission](https://github.com/rifkihariyanto25/php-student-admission) | New student admission: registration, selection by major, and a single announcement time for all results | PHP, MariaDB, Bootstrap |
+
+### Small Practice Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [android-online-registration](https://github.com/rifkihariyanto25/android-online-registration) | Registration form with validation and local storage | Java, Android, SQLite |
+| [ionic-http-crud](https://github.com/rifkihariyanto25/ionic-http-crud) | Contact list with create, read, update, and delete over a REST API | Ionic, Angular |
+| [materials-tab](https://github.com/rifkihariyanto25/materials-tab) | Keyboard accessible Material style tabs | HTML, CSS, JavaScript |
+| [vbnet-practice](https://github.com/rifkihariyanto25/vbnet-practice) | Console exercises: calculator, grading, and bubble sort | VB.NET, .NET 8 |
 
 ## GitHub Stats
 
