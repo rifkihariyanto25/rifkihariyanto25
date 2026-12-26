@@ -6,7 +6,6 @@
   <a href="https://rifkihariyanto.my.id/"><b>Portfolio</b></a> ·
   <a href="https://www.linkedin.com/in/rifkiadityahariyanto">LinkedIn</a> ·
   <a href="mailto:hariyantorifki25@gmail.com">Email</a> ·
-  <a href="https://www.instagram.com/rifkihariyanto25/">Instagram</a> ·
   <a href="https://rifkihariyanto25.blogspot.com/">Blog</a> ·
   <a href="https://www.youtube.com/channel/UC5MtHTAOmM9jmic4iHP4E8w">YouTube</a>
 </p>
