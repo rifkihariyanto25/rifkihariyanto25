@@ -49,29 +49,22 @@ I enjoy analytical problem solving, working in small teams, and keeping project 
   <img src="https://img.shields.io/badge/Trello-026AA7?style=flat-square&logo=trello&logoColor=white" alt="Trello" />
 </p>
 
-## Featured Project
+## Featured Projects
 
-<a href="https://github.com/rifkihariyanto25/digital-product-ecommerce">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rifkihariyanto25&repo=digital-product-ecommerce&title_color=1d4ed8&text_color=334155&icon_color=1d4ed8&bg_color=ffffff&border_color=e2e8f0" alt="Digital-Product-Ecommerce" />
-</a>
-
-E-commerce website for a client, migrated from static HTML/CSS/JS to a dynamic Laravel system with a Filament admin panel and Midtrans payments. More projects are on my [portfolio](https://rifkihariyanto.my.id/projects.html).
+| Project | What it does | Stack |
+|---|---|---|
+| **[Digital Product E-commerce](https://github.com/rifkihariyanto25/digital-product-ecommerce)** | Client project: online store for digital products with an admin panel and Midtrans payments, migrated from a static website | Laravel, Filament, Tailwind CSS |
+| **[SIDIMAS](https://github.com/rifkihariyanto25/sidimas)** ([live demo](https://sidimas-six.vercel.app)) | Tourism, culinary, and culture information system for Banyumas with an admin panel (team competition project, I was the project leader) | Next.js, Supabase, Tailwind CSS |
+| **[New Student Admission](https://github.com/rifkihariyanto25/php-student-admission)** | Registration, document review, selection by major, quota approval, and a single announcement time for all results | PHP, MariaDB, Bootstrap |
 
 ## More Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [rs-bunda-landing-page](https://github.com/rifkihariyanto25/rs-bunda-landing-page) | Hospital app: online registration, queues, examinations, inpatient care, cashier, and pharmacy (team project, I wrote the backend) | PHP, MySQL, JavaScript |
-| [php-student-admission](https://github.com/rifkihariyanto25/php-student-admission) | New student admission: registration, selection by major, and a single announcement time for all results | PHP, MariaDB, Bootstrap |
+| [Hospital App](https://github.com/rifkihariyanto25/rs-bunda-landing-page) | Online registration, queues, examinations, inpatient care, cashier, and pharmacy (team project, I wrote the backend) | PHP, MySQL, JavaScript |
+| [Dalang.AI](https://github.com/rifkihariyanto25/dalang-ai) | Turns wayang stories into content for YouTube, Instagram, and podcasts with AI | Python, Flask, Groq |
 
-### Small Practice Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [android-online-registration](https://github.com/rifkihariyanto25/android-online-registration) | Registration form with validation and local storage | Java, Android, SQLite |
-| [ionic-http-crud](https://github.com/rifkihariyanto25/ionic-http-crud) | Contact list with create, read, update, and delete over a REST API | Ionic, Angular |
-| [materials-tab](https://github.com/rifkihariyanto25/materials-tab) | Keyboard accessible Material style tabs | HTML, CSS, JavaScript |
-| [vbnet-practice](https://github.com/rifkihariyanto25/vbnet-practice) | Console exercises: calculator, grading, and bubble sort | VB.NET, .NET 8 |
+See all projects on my [portfolio](https://rifkihariyanto.my.id/projects.html).
 
 ## GitHub Stats
 
