@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://rifkihariyanto.my.id/"><img src="assets/header.svg" width="850" alt="Rifki Aditya Hariyanto, application and web developer, Application Developer intern at Polytron Indonesia, open to work and freelance" /></a>
+  <a href="https://rifkihariyanto.my.id/"><img src="assets/header.svg" width="850" alt="Rifki Aditya Hariyanto, application and web developer, Application Developer at Polytron Indonesia, open to work and freelance" /></a>
 </p>
 
 <p align="center">
